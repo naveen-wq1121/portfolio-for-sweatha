@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweatha | Personal Portfolio & Creative Showcase</title>
+  <meta name="description" content="Official personal portfolio of Sweatha - B.Tech (IT) student at MPNMJ Engineering College, Web Developer, Digital Marketer, JavaScript Programmer, Town Chess Champion, Photo Editor, and Daily Diary Writer.">
+  <meta name="theme-color" content="#0b0208">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-theme="dark">
+
+  <!-- HTML5 Canvas for Dynamic Particle Motion & Trail -->
+  <canvas id="motion-canvas"></canvas>
+
+  <!-- Custom Magnetic Cursor Follower -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="logo">
+        <div class="logo-badge">S</div>
+        <span>Sweatha<span class="gradient-text">.</span></span>
+      </a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#hobbies" class="nav-link">Interactive Corner</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle-btn" title="Toggle Dark/Light Pink Theme">
+          <span id="theme-icon">☀️</span>
+        </button>
+        <a href="#contact" class="btn btn-primary" style="padding: 0.6rem 1.4rem; font-size: 0.9rem;">Hire Me ✨</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span>✨ Welcome to my digital portfolio</span>
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Sweatha</span>
+        </h1>
+        <div class="hero-typing">
+          <span id="typing-text"></span><span class="typing-cursor"></span>
+        </div>
+        <div class="hero-college-tag">
+          🎓 <span>Pursuing <strong>B.Tech (IT)</strong> at <strong>MPNMJ Engineering College</strong></span>
+        </div>
+        <p class="hero-bio">
+          Passionate Web Developer, Digital Marketing Strategist, and JavaScript enthusiast. Combining analytical logic with creative visual editing and strategic thinking to build remarkable web experiences.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#hobbies" class="btn btn-primary">
+            <span>Explore Interactive Corner</span> 🎮
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <span>Get In Touch</span> ✉️
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image-container">
+        <div class="hero-aura"></div>
+        <div class="hero-avatar-frame">
+          <img src="assets/images/sweatha_avatar.png" alt="Sweatha Profile Illustration" class="hero-avatar-img">
+        </div>
+
+        <div class="hero-floating-card card-1">
+          <div class="card-icon">🏆</div>
+          <div class="card-info">
+            <h4>1st Prize Champion</h4>
+            <p>Hometown Chess Tournament</p>
+          </div>
+        </div>
+
+        <div class="hero-floating-card card-2">
+          <div class="card-icon">⚡</div>
+          <div class="card-info">
+            <h4>JS Expert 2025</h4>
+            <p>Web App Developer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me & Education Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      <p class="section-subtitle">Blending technical IT rigor with digital marketing strategy and creative arts</p>
+
+      <div class="about-grid">
+        <div class="glass-card">
+          <h3 style="font-size: 1.6rem; font-weight: 800; margin-bottom: 1rem;">Who I Am</h3>
+          <p style="color: var(--text-secondary); margin-bottom: 1.2rem;">
+            I am <strong>Sweatha</strong>, an ambitious Information Technology student who thrives at the intersection of technology and creative design. My journey spans writing clean JavaScript code, formulating high-impact digital marketing campaigns, and mastering strategic mind games like Chess.
+          </p>
+          <p style="color: var(--text-secondary);">
+            Whether I am crafting responsive dynamic web interfaces, analyzing SEO metrics, editing photos, or reflecting in my daily diary, I bring enthusiasm, precision, and continuous learning to every project.
+          </p>
+        </div>
+
+        <!-- Education Card -->
+        <div class="glass-card education-card" id="education">
+          <div class="education-header">
+            <div class="edu-badge">🎓</div>
+            <div>
+              <div class="college-name">MPNMJ Engineering College</div>
+              <div class="degree-title">B.Tech in Information Technology</div>
+            </div>
+          </div>
+          <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+            Currently pursuing my Bachelor of Technology degree in IT at M.P.Nachimuthu M.Jaganathan Engineering College.
+          </p>
+          <ul class="education-details">
+            <li>Core focus on Web Development, Algorithms & Software Engineering principles</li>
+            <li>Hands-on practical experience in JavaScript programming & DOM engineering</li>
+            <li>Specialization in modern front-end design, responsive grid systems & UX UI</li>
+            <li>Active participant in technical symposiums, workshops & strategic events</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title">Technical & <span class="gradient-text">Core Skills</span></h2>
+      <p class="section-subtitle">Capabilities developed through academic study, practical building, and certification</p>
+
+      <div class="skills-grid">
+        <!-- Skill 1 -->
+        <div class="glass-card skill-card">
+          <div class="skill-icon-wrap">💻</div>
+          <h3 class="skill-title">Web Developer</h3>
+          <p class="skill-desc">Building responsive, accessible, and high-performance websites using HTML5, CSS3, and JavaScript.</p>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" data-progress="92%"></div>
+          </div>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="glass-card skill-card">
+          <div class="skill-icon-wrap">📢</div>
+          <h3 class="skill-title">Digital Marketing</h3>
+          <p class="skill-desc">SEO optimization, social media marketing campaigns, audience analytics, and brand positioning.</p>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" data-progress="88%"></div>
+          </div>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="glass-card skill-card">
+          <div class="skill-icon-wrap">⚡</div>
+          <h3 class="skill-title">JavaScript</h3>
+          <p class="skill-desc">ES6+ syntax, asynchronous programming, DOM manipulations, particle engines, and interactive modules.</p>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" data-progress="90%"></div>
+          </div>
+        </div>
+
+        <!-- Skill 4 -->
+        <div class="glass-card skill-card">
+          <div class="skill-icon-wrap">🧠</div>
+          <h3 class="skill-title">Basic Programming</h3>
+          <p class="skill-desc">Problem solving, algorithmic thinking, data structures basics, clean code practices, and debugging.</p>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" data-progress="84%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section class="section" id="achievements">
+    <div class="container">
+      <h2 class="section-title">Milestones & <span class="gradient-text">Achievements</span></h2>
+      <p class="section-subtitle">Key achievements celebrating growth in intellect, technical expertise, and creativity</p>
+
+      <div class="achievements-wrapper">
+        <!-- Achievement 1 -->
+        <div class="achievement-item">
+          <div class="achievement-dot">🏆</div>
+          <div class="glass-card achievement-content">
+            <span class="achievement-year">Tournament Win</span>
+            <h3 class="achievement-title">1st Prize in Hometown Chess Championship</h3>
+            <p style="color: var(--text-secondary); font-size: 0.95rem;">
+              Secured 1st place in our hometown chess tournament. Demonstrated strategic tactics, mental endurance, and opening preparation against tough opponents.
+            </p>
+          </div>
+        </div>
+
+        <!-- Achievement 2 -->
+        <div class="achievement-item">
+          <div class="achievement-dot">📜</div>
+          <div class="glass-card achievement-content">
+            <span class="achievement-year">2024 Milestone</span>
+            <h3 class="achievement-title">Digital Marketing Certification Completed</h3>
+            <p style="color: var(--text-secondary); font-size: 0.95rem;">
+              Finished comprehensive Digital Marketing certification in 2024. Mastered SEO, content marketing strategy, social analytics, and conversion optimization.
+            </p>
+          </div>
+        </div>
+
+        <!-- Achievement 3 -->
+        <div class="achievement-item">
+          <div class="achievement-dot">⚡</div>
+          <div class="glass-card achievement-content">
+            <span class="achievement-year">2025 Mastery</span>
+            <h3 class="achievement-title">JavaScript Programming Learnt & Built</h3>
+            <p style="color: var(--text-secondary); font-size: 0.95rem;">
+              Mastered JavaScript programming in 2025. Developed custom interactive web tools, canvas physics applications, and dynamic user interfaces.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Hobbies & Creative Corner Section -->
+  <section class="section" id="hobbies">
+    <div class="container">
+      <h2 class="section-title">Interactive <span class="gradient-text">Creative Corner</span></h2>
+      <p class="section-subtitle">Experience Sweatha's passions firsthand through live interactive web tools!</p>
+
+      <!-- Tabs Switcher -->
+      <div class="hobbies-tabs">
+        <button class="hobby-tab-btn active" data-target="pane-chess">
+          <span>♟️ Chess Arena</span>
+        </button>
+        <button class="hobby-tab-btn" data-target="pane-photo">
+          <span>📸 Live Photo Editor</span>
+        </button>
+        <button class="hobby-tab-btn" data-target="pane-diary">
+          <span>📖 Daily Diary Reader</span>
+        </button>
+      </div>
+
+      <!-- Tab 1: Chess Arena -->
+      <div class="hobby-pane active" id="pane-chess">
+        <div class="glass-card chess-container">
+          <div>
+            <div class="chess-board-wrap" id="chess-board"></div>
+          </div>
+          <div class="chess-panel">
+            <h3>Chess Champion Arena 🏆</h3>
+            <p style="color: var(--text-secondary); font-size: 0.95rem;">
+              Celebrating Sweatha's 1st Prize Town Chess Victory! Challenge Sweatha's AI engine or test tactical moves right on the board.
+            </p>
+            <div class="chess-status-box" id="chess-status">
+              You are playing White. Click a white piece to begin your move!
+            </div>
+            <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+              <button class="btn btn-primary" id="chess-reset-btn" style="padding: 0.6rem 1.2rem; font-size: 0.85rem;">Reset Board 🔄</button>
+              <button class="btn btn-secondary" id="chess-puzzle-btn" style="padding: 0.6rem 1.2rem; font-size: 0.85rem;">Load Puzzle 🧩</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Photo Editor Studio -->
+      <div class="hobby-pane" id="pane-photo">
+        <div class="glass-card editor-container">
+          <div class="editor-canvas-wrap">
+            <canvas id="photo-canvas"></canvas>
+          </div>
+          <div class="editor-controls">
+            <h3>Photo Studio Filter 📸</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 0.5rem;">
+              Adjust live visual styles or upload your own photo to apply custom Pink Cyber filters!
+            </p>
+
+            <div class="control-group">
+              <label>Brightness: <span id="brightness-val">100%</span></label>
+              <input type="range" class="slider" id="brightness-slider" min="50" max="180" value="100">
+            </div>
+
+            <div class="control-group">
+              <label>Contrast: <span id="contrast-val">100%</span></label>
+              <input type="range" class="slider" id="contrast-slider" min="50" max="200" value="100">
+            </div>
+
+            <div class="control-group">
+              <label>Pink Cyber Tint: <span id="pink-val">0%</span></label>
+              <input type="range" class="slider" id="pink-slider" min="0" max="80" value="0">
+            </div>
+
+            <div class="control-group">
+              <label>Soft Blur: <span id="blur-val">0px</span></label>
+              <input type="range" class="slider" id="blur-slider" min="0" max="10" value="0">
+            </div>
+
+            <div class="preset-btns">
+              <button class="preset-btn" data-preset="pink-glow">Pink Glow ✨</button>
+              <button class="preset-btn" data-preset="cyberpunk">Cyber 💖</button>
+              <button class="preset-btn" data-preset="vintage">Vintage 🌹</button>
+            </div>
+
+            <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.5rem;">
+              <label class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.85rem; cursor: pointer;">
+                <span>Upload Photo</span> 📁
+                <input type="file" id="photo-upload-input" accept="image/*" style="display: none;">
+              </label>
+              <button class="btn btn-primary" id="download-photo-btn" style="padding: 0.5rem 1rem; font-size: 0.85rem;">Download 💾</button>
+              <button class="preset-btn" id="reset-photo-btn" style="padding: 0.5rem; font-size: 0.85rem;">Reset</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 3: Daily Diary Reader -->
+      <div class="hobby-pane" id="pane-diary">
+        <div class="diary-book">
+          <div class="diary-header">
+            <div>
+              <div style="font-size: 0.85rem; color: var(--accent-primary); font-weight: 700;">SWEATHA'S PERSONAL DIARY 📖</div>
+              <h3 id="diary-title-text" style="font-size: 1.4rem; font-weight: 800; color: var(--text-primary);">Building Dreams with Code & Creativity</h3>
+            </div>
+            <div class="diary-date" id="diary-date-text">August 10, 2026</div>
+          </div>
+
+          <div class="diary-quote" id="diary-quote-text">
+            "Every line of code is a thought captured in logic, and every design is a feeling expressed in colors."
+          </div>
+
+          <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.8;" id="diary-body-text">
+            Today at MPNMJ Engineering College, I reflected on my journey from basic programming to building full JavaScript web applications. Combining digital marketing analytics with clean front-end UI creates pure magic!
+          </p>
+
+          <div class="diary-nav">
+            <button class="btn btn-secondary" id="diary-prev-btn" style="padding: 0.5rem 1.2rem; font-size: 0.85rem;">⬅️ Previous Entry</button>
+            <span id="diary-page-num" style="font-weight: 700; color: var(--accent-light); font-size: 0.9rem;">Entry 1 of 4</span>
+            <button class="btn btn-primary" id="diary-next-btn" style="padding: 0.5rem 1.2rem; font-size: 0.85rem;">Next Entry ➡️</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      <p class="section-subtitle">Web development and digital marketing portfolio work</p>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="glass-card project-card">
+          <div class="project-tag-bar">
+            <span class="project-tag">JavaScript 2025</span>
+            <span class="project-tag">HTML5 Canvas</span>
+            <span class="project-tag">Web Dev</span>
+          </div>
+          <h3 class="project-title">Interactive Motion & Particle Suite</h3>
+          <p class="project-desc">
+            A dynamic front-end web application featuring custom spring-physics cursor tracking, particle trail rendering, and dual theme glassmorphism.
+          </p>
+          <a href="#hero" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.85rem; align-self: flex-start;">View Demo 🔗</a>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="glass-card project-card">
+          <div class="project-tag-bar">
+            <span class="project-tag">Digital Marketing 2024</span>
+            <span class="project-tag">SEO Strategy</span>
+            <span class="project-tag">Analytics</span>
+          </div>
+          <h3 class="project-title">Digital Marketing Growth Strategy</h3>
+          <p class="project-desc">
+            End-to-end digital marketing campaign planning, social media audience engagement tactics, SEO optimization, and web traffic analytics conversion.
+          </p>
+          <a href="#contact" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.85rem; align-self: flex-start;">Case Study 📊</a>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="glass-card project-card">
+          <div class="project-tag-bar">
+            <span class="project-tag">Photo Editing</span>
+            <span class="project-tag">Visual Styling</span>
+            <span class="project-tag">UI Design</span>
+          </div>
+          <h3 class="project-title">Creative Photo Filter Studio</h3>
+          <p class="project-desc">
+            In-browser image manipulation tool supporting preset filters, contrast & tint controls, file uploads, and high-resolution rendering.
+          </p>
+          <a href="#hobbies" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.85rem; align-self: flex-start;">Try Tool 📸</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      <p class="section-subtitle">Let's collaborate on web development, digital marketing, or creative projects!</p>
+
+      <div class="contact-grid">
+        <div class="glass-card">
+          <h3 style="font-size: 1.6rem; font-weight: 800; margin-bottom: 1rem;">Contact Information</h3>
+          <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+            Feel free to reach out for web development opportunities, digital marketing queries, or a friendly game of chess!
+          </p>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <div class="contact-icon">📧</div>
+              <div>
+                <h5 style="font-size: 0.85rem; color: var(--text-muted);">Email</h5>
+                <p style="font-weight: 700;">sweatha.it@mpnmj.ac.in</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon">🎓</div>
+              <div>
+                <h5 style="font-size: 0.85rem; color: var(--text-muted);">College</h5>
+                <p style="font-weight: 700;">MPNMJ Engineering College (B.Tech IT)</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <h5 style="font-size: 0.85rem; color: var(--text-muted);">Location</h5>
+                <p style="font-weight: 700;">Tamil Nadu, India</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="glass-card">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" class="form-input" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" class="form-input" placeholder="name@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" class="form-textarea" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; padding: 1rem;">
+              <span>Send Message</span> 🚀
+            </button>
+
+            <div id="form-feedback" style="display: none; padding: 0.8rem; background: rgba(0, 200, 100, 0.15); border: 1px solid #00c864; border-radius: 12px; color: #00ff80; font-size: 0.9rem; text-align: center; margin-top: 0.5rem;"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Sweatha. Designed & Developed with 💖 in Dark & Light Pink aesthetic.</p>
+      <p style="font-size: 0.85rem; margin-top: 0.4rem; color: var(--text-muted);">
+        B.Tech (IT) • MPNMJ Engineering College • Web Developer • Digital Marketing • Chess Champion
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/cursor-motion.js"></script>
+  <script src="js/chess-widget.js"></script>
+  <script src="js/photo-editor.js"></script>
+  <script src="js/diary-widget.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
